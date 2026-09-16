@@ -1,12 +1,28 @@
 # notmyfault documentation
 
+<p align="center">
+  <img alt="notmyfault: it's not your fault. The croissant mascot holds a verdict sheet reading &quot;Not your fault&quot;." src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/banner.jpg">
+</p>
+
 notmyfault is a GitHub Action that remembers how every test behaves on your default branch, then tells each pull request whether a failing test is **new**, **known to be flaky** or **already broken**.
+
+<p align="center">
+  <img alt="Three-panel comic. A developer panics in front of a red build. The croissant mascot rushes in with the test's history in a notebook. The croissant points out &quot;flaky&quot; and the developer relaxes with a coffee." src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/comic-strip.jpg">
+</p>
 
 ## Start here
 
 - [Live demo](https://github.com/tashikomaaa/notmyfault-demo/pull/1): a real pull request with a new failure, a test already broken on `main` and a flaky test.
 - [Getting started](Getting-started): add notmyfault to a workflow in five minutes.
 - [Reading the report](Reading-the-report): what each verdict means and what to do about it.
+
+<p align="center">
+  <a href="Reading-the-report#-new-failure"><img alt="New failure" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-new.png" width="88"></a>
+  <a href="Reading-the-report#-suspect"><img alt="Suspect" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-suspect.png" width="88"></a>
+  <a href="Reading-the-report#-already-failing"><img alt="Already failing" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-broken.png" width="88"></a>
+  <a href="Reading-the-report#-known-flaky--probably-flaky"><img alt="Known flaky or probably flaky" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-flaky.png" width="88"></a>
+  <a href="Reading-the-report#the-headline"><img alt="All tests passed" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-passed.png" width="88"></a>
+</p>
 
 ## Guides
 

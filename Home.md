@@ -17,10 +17,10 @@ notmyfault is a GitHub Action that remembers how every test behaves on your defa
 - [Reading the report](Reading-the-report): what each verdict means and what to do about it.
 
 <p align="center">
-  <a href="Reading-the-report#-new-failure"><img alt="New failure" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-new.png" width="88"></a>
-  <a href="Reading-the-report#-suspect"><img alt="Suspect" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-suspect.png" width="88"></a>
-  <a href="Reading-the-report#-already-failing"><img alt="Already failing" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-broken.png" width="88"></a>
-  <a href="Reading-the-report#-known-flaky--probably-flaky"><img alt="Known flaky or probably flaky" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-flaky.png" width="88"></a>
+  <a href="Reading-the-report#new-failure"><img alt="New failure" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-new.png" width="88"></a>
+  <a href="Reading-the-report#suspect"><img alt="Suspect" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-suspect.png" width="88"></a>
+  <a href="Reading-the-report#already-failing"><img alt="Already failing" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-broken.png" width="88"></a>
+  <a href="Reading-the-report#known-flaky--probably-flaky"><img alt="Known flaky or probably flaky" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-flaky.png" width="88"></a>
   <a href="Reading-the-report#the-headline"><img alt="All tests passed" src="https://github.com/tashikomaaa/notmyfault/raw/main/docs/assets/verdict-passed.png" width="88"></a>
 </p>
 

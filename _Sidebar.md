@@ -1,7 +1,7 @@
 **[Home](Home)**
 
-- [Getting started](Getting-started)
 - [Reading the report](Reading-the-report)
+- [Getting started](Getting-started)
 - [Quarantine flaky tests](Quarantine-flaky-tests)
 - [Test runners](Test-runners)
 - [Recipes](Recipes)

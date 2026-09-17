@@ -7,6 +7,7 @@
 - [Quarantine flaky tests](Quarantine-flaky-tests)
 - [Test runners](Test-runners)
 - [Recipes](Recipes)
+- [Dashboard across repositories](Dashboard-across-repositories)
 - [Configuration](Configuration)
 - [How it works](How-it-works)
 - [Permissions and security](Permissions-and-security)

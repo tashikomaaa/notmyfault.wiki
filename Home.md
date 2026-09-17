@@ -16,6 +16,7 @@ notmyfault is a GitHub Action, also available for GitLab CI/CD, that remembers h
 - [Getting started](Getting-started): add notmyfault to a workflow in five minutes.
 - [GitLab CI/CD](GitLab-CI-CD): the same on GitLab, with merge request comments and the Code Quality widget.
 - [Forgejo and Gitea Actions](Forgejo-and-Gitea-Actions): the same action, in their GitHub-compatible workflows.
+- [Any other CI system](Any-other-CI-system): Jenkins, CircleCI, Buildkite and others, with Node.js and git.
 - [Reading the report](Reading-the-report): what each verdict means and what to do about it.
 
 <p align="center">

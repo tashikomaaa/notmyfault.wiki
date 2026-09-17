@@ -3,6 +3,7 @@
 - [Reading the report](Reading-the-report)
 - [Getting started](Getting-started)
 - [GitLab CI/CD](GitLab-CI-CD)
+- [Forgejo and Gitea Actions](Forgejo-and-Gitea-Actions)
 - [Quarantine flaky tests](Quarantine-flaky-tests)
 - [Test runners](Test-runners)
 - [Recipes](Recipes)
